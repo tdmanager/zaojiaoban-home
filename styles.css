@@ -20,6 +20,13 @@
   --warm-fixed: #ffdcc6;
   --on-warm-variant: #713702;
 
+  --lagoon: #176659;
+  --lagoon-container: #2e8273;
+  --lagoon-fixed-soft: rgba(46, 130, 115, 0.13);
+  --lagoon-border: rgba(46, 130, 115, 0.32);
+  --on-lagoon: #ffffff;
+  --on-lagoon-variant: #155349;
+
   --text: #1b1c17;
   --text-muted: #414943;
   --border: rgba(192, 201, 193, 0.65);
@@ -206,6 +213,15 @@ a {
   background: var(--sprout);
 }
 
+.btn-lagoon {
+  background: var(--lagoon-container);
+  color: var(--on-lagoon);
+}
+
+.btn-lagoon:hover {
+  background: var(--lagoon);
+}
+
 .btn-full-sm {
   width: 100%;
 }
@@ -367,6 +383,12 @@ a {
   }
 }
 
+@media (min-width: 1024px) {
+  .tools-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 .tool-card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -410,6 +432,11 @@ a {
   border: 1px solid var(--sprout-border);
 }
 
+.tool-banner-lagoon {
+  background: var(--lagoon-fixed-soft);
+  border: 1px solid var(--lagoon-border);
+}
+
 .tool-banner-left {
   display: flex;
   align-items: center;
@@ -447,6 +474,10 @@ a {
   color: var(--sprout);
 }
 
+.tool-tag-lagoon {
+  color: var(--lagoon);
+}
+
 .tool-domain {
   font-size: 13px;
   font-weight: 600;
@@ -460,12 +491,20 @@ a {
   color: var(--on-sprout-variant);
 }
 
+.tool-domain-lagoon {
+  color: var(--on-lagoon-variant);
+}
+
 .tool-deco-forest {
   color: var(--primary);
 }
 
 .tool-deco-sprout {
   color: var(--sprout);
+}
+
+.tool-deco-lagoon {
+  color: var(--lagoon);
 }
 
 .tool-title {
